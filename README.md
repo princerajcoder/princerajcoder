@@ -27,22 +27,22 @@
 <table align="center">
   <tr>
     <td align="center" width="25%">
-      <h3>ðŸŽ“</h3>
+      <b>&#127891;</b><br/>
       <b>B.Tech IT</b><br/>
       <sub>KIIT University<br/>Class of 2027</sub>
     </td>
     <td align="center" width="25%">
-      <h3>ðŸš€</h3>
+      <b>&#128640;</b><br/>
       <b>Building</b><br/>
       <sub>Real-world apps with<br/>modern technologies</sub>
     </td>
     <td align="center" width="25%">
-      <h3>ðŸ§ </h3>
+      <b>&#129504;</b><br/>
       <b>Learning</b><br/>
       <sub>RAG, MCP and<br/>AI integrations</sub>
     </td>
     <td align="center" width="25%">
-      <h3>ðŸŽ¯</h3>
+      <b>&#127919;</b><br/>
       <b>Preparing</b><br/>
       <sub>Software Development<br/>Engineer opportunities</sub>
     </td>
@@ -71,10 +71,10 @@
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| ðŸŽ¥ **NexMeet** | AI-powered video conferencing SaaS | `Next.js` `LiveKit` `Supabase` |
-| ðŸ’¸ **Finexis** | AI-powered finance application | `React` `AI` `APIs` |
-| ðŸŒ **Wanderlust** | Full-stack travel application | `MERN` |
-| ðŸ©º **Skin Health AI** | Explainable skin disease identification | `Python` `EfficientNet-B0` |
+| &#127909; **NexMeet** | AI-powered video conferencing SaaS | `Next.js` `LiveKit` `Supabase` |
+| &#128184; **Finexis** | AI-powered finance application | `React` `AI` `APIs` |
+| &#127757; **Wanderlust** | Full-stack travel application | `MERN` |
+| &#129658; **Skin Health AI** | Explainable skin disease identification | `Python` `EfficientNet-B0` |
 
 </div>
 
