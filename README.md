@@ -48,12 +48,7 @@
 
 <div align="center">
 
-| Project | What it is | Stack |
-|:--|:--|:--|
-| &#127909; **NexMeet** | AI-powered video conferencing SaaS | `Next.js` `LiveKit` `Supabase` |
-| &#128184; **Finexis** | AI-powered finance application | `React` `AI` `APIs` |
-| &#127757; **Wanderlust** | Full-stack travel application | `MERN` |
-| &#129658; **Skin Health AI** | Explainable skin disease identification | `Python` `EfficientNet-B0` |
+<img src="./assets/projects-table-3d.svg" width="100%" alt="Projects table in 3D"/>
 
 </div>
 

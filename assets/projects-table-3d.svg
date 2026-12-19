@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700" role="img" aria-label="Projects table in 3D">
+  <title>Projects table in 3D</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset="1" stop-color="#1a1036"/></linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <linearGradient id="slab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#312e81"/><stop offset="1" stop-color="#581c87"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+    <clipPath id="r0"><rect x="30" y="232" width="960" height="84" rx="14"/></clipPath>
+    <clipPath id="r1"><rect x="30" y="334" width="960" height="84" rx="14"/></clipPath>
+    <clipPath id="r2"><rect x="30" y="436" width="960" height="84" rx="14"/></clipPath>
+    <clipPath id="r3"><rect x="30" y="538" width="960" height="84" rx="14"/></clipPath>
+  </defs>
+  <rect width="1100" height="700" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1098" height="698" rx="27" fill="none" stroke="#a78bfa" stroke-opacity="0.35"/>
+  <text x="58.1" y="96.1" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#4c1d95">PROJECT MATRIX</text>
+  <text x="57.2" y="95.2" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#461c8c">PROJECT MATRIX</text>
+  <text x="56.3" y="94.3" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#411c84">PROJECT MATRIX</text>
+  <text x="55.4" y="93.4" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#3c1c7c">PROJECT MATRIX</text>
+  <text x="54.5" y="92.5" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#371c74">PROJECT MATRIX</text>
+  <text x="53.6" y="91.6" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#321b6b">PROJECT MATRIX</text>
+  <text x="52.7" y="90.7" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#2d1b63">PROJECT MATRIX</text>
+  <text x="51.8" y="89.8" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#281b5b">PROJECT MATRIX</text>
+  <text x="50.9" y="88.9" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#231b53">PROJECT MATRIX</text>
+  <text x="50" y="88" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="url(#tg)" stroke="#fff" stroke-opacity="0.35">PROJECT MATRIX</text>
+  <text x="52" y="122" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#94a3b8">// what I built, what it does, what powers it</text>
+  <g transform="translate(95 0) skewX(-10)">
+    <rect x="40.8" y="162" width="960" height="52" rx="14" fill="#0e0d25"/>
+    <rect x="39.0" y="160" width="960" height="52" rx="14" fill="#11102d"/>
+    <rect x="37.2" y="158" width="960" height="52" rx="14" fill="#141234"/>
+    <rect x="35.4" y="156" width="960" height="52" rx="14" fill="#17153c"/>
+    <rect x="33.6" y="154" width="960" height="52" rx="14" fill="#191844"/>
+    <rect x="31.8" y="152" width="960" height="52" rx="14" fill="#1c1b4c"/>
+    <rect x="30" y="150" width="960" height="52" rx="14" fill="url(#head)" stroke="#a78bfa" stroke-opacity="0.8" stroke-width="1.4"/>
+    <rect x="48" y="151" width="924" height="2" rx="1" fill="#ddd6fe" opacity="0.7"/>
+    <text x="136" y="183" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="16" font-weight="900" fill="#ede9fe" letter-spacing="3">PROJECT</text>
+    <text x="340" y="183" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="16" font-weight="900" fill="#ede9fe" letter-spacing="3">WHAT IT IS</text>
+    <text x="690" y="183" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="16" font-weight="900" fill="#ede9fe" letter-spacing="3">STACK</text>
+    <!-- row 1: NexMeet -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;6 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5s" begin="0.0s" repeatCount="indefinite"/>
+      <rect x="36" y="250" width="960" height="84" rx="14" fill="#14b8a6" opacity="0.2" filter="url(#blur)"/>
+      <rect x="42.6" y="246" width="960" height="84" rx="14" fill="#0b655b"/>
+      <rect x="40.8" y="244" width="960" height="84" rx="14" fill="#0a5f56"/>
+      <rect x="39.0" y="242" width="960" height="84" rx="14" fill="#095a51"/>
+      <rect x="37.2" y="240" width="960" height="84" rx="14" fill="#09544c"/>
+      <rect x="35.4" y="238" width="960" height="84" rx="14" fill="#084f47"/>
+      <rect x="33.6" y="236" width="960" height="84" rx="14" fill="#084942"/>
+      <rect x="31.8" y="234" width="960" height="84" rx="14" fill="#07443d"/>
+      <rect x="30" y="232" width="960" height="84" rx="14" fill="url(#slab)" stroke="#14b8a6" stroke-opacity="0.95" stroke-width="1.5"/>
+      <rect x="30" y="244" width="7" height="60" rx="3.5" fill="#14b8a6"/>
+      <rect x="50" y="233" width="920" height="2" rx="1" fill="#99f6e4" opacity="0.75"/>
+      <circle cx="88" cy="270.8" r="33.6" fill="#14b8a6" opacity="0.2" filter="url(#blur)"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.5s" begin="0.0s" repeatCount="indefinite"/>
+        <polygon points="88,242.0 108.8,254.0 88,266 67.2,254.0" fill="#99f6e4" stroke="#fff" stroke-opacity="0.35" stroke-width="0.8"/>
+        <polygon points="67.2,254.0 88,266 88,290 67.2,278.0" fill="#14b8a6" stroke="#fff" stroke-opacity="0.2" stroke-width="0.8"/>
+        <polygon points="88,266 108.8,254.0 108.8,278.0 88,290" fill="#0f766e" stroke="#fff" stroke-opacity="0.12" stroke-width="0.8"/>
+        <text transform="matrix(0.866 -0.5 0.866 0.5 67.2 254.0)" x="12.0" y="15.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="9" font-weight="700" fill="#094c47">NM</text>
+      </g>
+      <text x="136" y="282" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#fff">NexMeet</text>
+      <text x="340" y="281" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#c7d2fe">AI-powered video conferencing SaaS</text>
+      <rect x="693.2" y="264" width="77" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="692.4" y="263" width="77" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="691.6" y="262" width="77" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="690.8" y="261" width="77" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="690" y="260" width="77" height="28" rx="14" fill="#119c8d" stroke="#99f6e4" stroke-opacity="0.8"/>
+      <text x="729" y="279" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fff">Next.js</text>
+      <rect x="782.4" y="264" width="77" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="781.6" y="263" width="77" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="780.8" y="262" width="77" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="780.0" y="261" width="77" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="779" y="260" width="77" height="28" rx="14" fill="#119c8d" stroke="#99f6e4" stroke-opacity="0.8"/>
+      <text x="818" y="279" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fff">LiveKit</text>
+      <rect x="871.6" y="264" width="85" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="870.8" y="263" width="85" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="870.0" y="262" width="85" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="869.2" y="261" width="85" height="28" rx="14" fill="#0a5c53"/>
+      <rect x="868" y="260" width="85" height="28" rx="14" fill="#119c8d" stroke="#99f6e4" stroke-opacity="0.8"/>
+      <text x="911" y="279" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fff">Supabase</text>
+      <g clip-path="url(#r0)"><rect x="-130" y="226" width="90" height="96" fill="url(#shine)" transform="skewX(-20)">
+        <animate attributeName="x" values="-170;1150;1150" keyTimes="0;0.45;1" dur="6s" begin="0.0s" repeatCount="indefinite"/>
+      </rect></g>
+    </g>
+    <!-- row 2: Finexis -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;6 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5s" begin="0.7s" repeatCount="indefinite"/>
+      <rect x="36" y="352" width="960" height="84" rx="14" fill="#8b5cf6" opacity="0.2" filter="url(#blur)"/>
+      <rect x="42.6" y="348" width="960" height="84" rx="14" fill="#4c3287"/>
+      <rect x="40.8" y="346" width="960" height="84" rx="14" fill="#482f7f"/>
+      <rect x="39.0" y="344" width="960" height="84" rx="14" fill="#442d78"/>
+      <rect x="37.2" y="342" width="960" height="84" rx="14" fill="#3f2a71"/>
+      <rect x="35.4" y="340" width="960" height="84" rx="14" fill="#3b2769"/>
+      <rect x="33.6" y="338" width="960" height="84" rx="14" fill="#372462"/>
+      <rect x="31.8" y="336" width="960" height="84" rx="14" fill="#33225b"/>
+      <rect x="30" y="334" width="960" height="84" rx="14" fill="url(#slab)" stroke="#8b5cf6" stroke-opacity="0.95" stroke-width="1.5"/>
+      <rect x="30" y="346" width="7" height="60" rx="3.5" fill="#8b5cf6"/>
+      <rect x="50" y="335" width="920" height="2" rx="1" fill="#ddd6fe" opacity="0.75"/>
+      <circle cx="88" cy="372.8" r="33.6" fill="#8b5cf6" opacity="0.2" filter="url(#blur)"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.5s" begin="0.3s" repeatCount="indefinite"/>
+        <polygon points="88,344.0 108.8,356.0 88,368 67.2,356.0" fill="#ddd6fe" stroke="#fff" stroke-opacity="0.35" stroke-width="0.8"/>
+        <polygon points="67.2,356.0 88,368 88,392 67.2,380.0" fill="#8b5cf6" stroke="#fff" stroke-opacity="0.2" stroke-width="0.8"/>
+        <polygon points="88,368 108.8,356.0 108.8,380.0 88,392" fill="#5b21b6" stroke="#fff" stroke-opacity="0.12" stroke-width="0.8"/>
+        <text transform="matrix(0.866 -0.5 0.866 0.5 67.2 356.0)" x="12.0" y="15.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="9" font-weight="700" fill="#3b1576">FX</text>
+      </g>
+      <text x="136" y="384" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#fff">Finexis</text>
+      <text x="340" y="383" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#c7d2fe">AI-powered finance application</text>
+      <rect x="693.2" y="366" width="62" height="28" rx="14" fill="#452e7b"/>
+      <rect x="692.4" y="365" width="62" height="28" rx="14" fill="#452e7b"/>
+      <rect x="691.6" y="364" width="62" height="28" rx="14" fill="#452e7b"/>
+      <rect x="690.8" y="363" width="62" height="28" rx="14" fill="#452e7b"/>
+      <rect x="690" y="362" width="62" height="28" rx="14" fill="#764ed1" stroke="#ddd6fe" stroke-opacity="0.8"/>
+      <text x="721" y="381" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fff">React</text>
+      <rect x="767.2" y="366" width="39" height="28" rx="14" fill="#452e7b"/>
+      <rect x="766.4" y="365" width="39" height="28" rx="14" fill="#452e7b"/>
+      <rect x="765.6" y="364" width="39" height="28" rx="14" fill="#452e7b"/>
+      <rect x="764.8" y="363" width="39" height="28" rx="14" fill="#452e7b"/>
+      <rect x="764" y="362" width="39" height="28" rx="14" fill="#764ed1" stroke="#ddd6fe" stroke-opacity="0.8"/>
+      <text x="784" y="381" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fff">AI</text>
+      <rect x="818.4" y="366" width="54" height="28" rx="14" fill="#452e7b"/>
+      <rect x="817.6" y="365" width="54" height="28" rx="14" fill="#452e7b"/>
+      <rect x="816.8" y="364" width="54" height="28" rx="14" fill="#452e7b"/>
+      <rect x="816.0" y="363" width="54" height="28" rx="14" fill="#452e7b"/>
+      <rect x="815" y="362" width="54" height="28" rx="14" fill="#764ed1" stroke="#ddd6fe" stroke-opacity="0.8"/>
+      <text x="842" y="381" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fff">APIs</text>
+      <g clip-path="url(#r1)"><rect x="-130" y="328" width="90" height="96" fill="url(#shine)" transform="skewX(-20)">
+        <animate attributeName="x" values="-170;1150;1150" keyTimes="0;0.45;1" dur="6s" begin="1.2s" repeatCount="indefinite"/>
+      </rect></g>
+    </g>
+    <!-- row 3: Wanderlust -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;6 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5s" begin="1.4s" repeatCount="indefinite"/>
+      <rect x="36" y="454" width="960" height="84" rx="14" fill="#22c55e" opacity="0.2" filter="url(#blur)"/>
+      <rect x="42.6" y="450" width="960" height="84" rx="14" fill="#126c33"/>
+      <rect x="40.8" y="448" width="960" height="84" rx="14" fill="#116630"/>
+      <rect x="39.0" y="446" width="960" height="84" rx="14" fill="#10602e"/>
+      <rect x="37.2" y="444" width="960" height="84" rx="14" fill="#0f5a2b"/>
+      <rect x="35.4" y="442" width="960" height="84" rx="14" fill="#0e5428"/>
+      <rect x="33.6" y="440" width="960" height="84" rx="14" fill="#0d4e25"/>
+      <rect x="31.8" y="438" width="960" height="84" rx="14" fill="#0c4822"/>
+      <rect x="30" y="436" width="960" height="84" rx="14" fill="url(#slab)" stroke="#22c55e" stroke-opacity="0.95" stroke-width="1.5"/>
+      <rect x="30" y="448" width="7" height="60" rx="3.5" fill="#22c55e"/>
+      <rect x="50" y="437" width="920" height="2" rx="1" fill="#bbf7d0" opacity="0.75"/>
+      <circle cx="88" cy="474.8" r="33.6" fill="#22c55e" opacity="0.2" filter="url(#blur)"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.5s" begin="0.6s" repeatCount="indefinite"/>
+        <polygon points="88,446.0 108.8,458.0 88,470 67.2,458.0" fill="#bbf7d0" stroke="#fff" stroke-opacity="0.35" stroke-width="0.8"/>
+        <polygon points="67.2,458.0 88,470 88,494 67.2,482.0" fill="#22c55e" stroke="#fff" stroke-opacity="0.2" stroke-width="0.8"/>
+        <polygon points="88,470 108.8,458.0 108.8,482.0 88,494" fill="#166534" stroke="#fff" stroke-opacity="0.12" stroke-width="0.8"/>
+        <text transform="matrix(0.866 -0.5 0.866 0.5 67.2 458.0)" x="12.0" y="15.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="9" font-weight="700" fill="#0e4121">WL</text>
+      </g>
+      <text x="136" y="486" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#fff">Wanderlust</text>
+      <text x="340" y="485" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#c7d2fe">Full-stack travel application</text>
+      <rect x="693.2" y="468" width="54" height="28" rx="14" fill="#11622f"/>
+      <rect x="692.4" y="467" width="54" height="28" rx="14" fill="#11622f"/>
+      <rect x="691.6" y="466" width="54" height="28" rx="14" fill="#11622f"/>
+      <rect x="690.8" y="465" width="54" height="28" rx="14" fill="#11622f"/>
+      <rect x="690" y="464" width="54" height="28" rx="14" fill="#1ca74f" stroke="#bbf7d0" stroke-opacity="0.8"/>
+      <text x="717" y="483" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fff">MERN</text>
+      <g clip-path="url(#r2)"><rect x="-130" y="430" width="90" height="96" fill="url(#shine)" transform="skewX(-20)">
+        <animate attributeName="x" values="-170;1150;1150" keyTimes="0;0.45;1" dur="6s" begin="2.4s" repeatCount="indefinite"/>
+      </rect></g>
+    </g>
+    <!-- row 4: Skin Health AI -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;6 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5s" begin="2.0999999999999996s" repeatCount="indefinite"/>
+      <rect x="36" y="556" width="960" height="84" rx="14" fill="#f97316" opacity="0.2" filter="url(#blur)"/>
+      <rect x="42.6" y="552" width="960" height="84" rx="14" fill="#883f0c"/>
+      <rect x="40.8" y="550" width="960" height="84" rx="14" fill="#813b0b"/>
+      <rect x="39.0" y="548" width="960" height="84" rx="14" fill="#7a380a"/>
+      <rect x="37.2" y="546" width="960" height="84" rx="14" fill="#72340a"/>
+      <rect x="35.4" y="544" width="960" height="84" rx="14" fill="#6b3109"/>
+      <rect x="33.6" y="542" width="960" height="84" rx="14" fill="#632e08"/>
+      <rect x="31.8" y="540" width="960" height="84" rx="14" fill="#5c2a08"/>
+      <rect x="30" y="538" width="960" height="84" rx="14" fill="url(#slab)" stroke="#f97316" stroke-opacity="0.95" stroke-width="1.5"/>
+      <rect x="30" y="550" width="7" height="60" rx="3.5" fill="#f97316"/>
+      <rect x="50" y="539" width="920" height="2" rx="1" fill="#fed7aa" opacity="0.75"/>
+      <circle cx="88" cy="576.8" r="33.6" fill="#f97316" opacity="0.2" filter="url(#blur)"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.5s" begin="0.8999999999999999s" repeatCount="indefinite"/>
+        <polygon points="88,548.0 108.8,560.0 88,572 67.2,560.0" fill="#fed7aa" stroke="#fff" stroke-opacity="0.35" stroke-width="0.8"/>
+        <polygon points="67.2,560.0 88,572 88,596 67.2,584.0" fill="#f97316" stroke="#fff" stroke-opacity="0.2" stroke-width="0.8"/>
+        <polygon points="88,572 108.8,560.0 108.8,584.0 88,596" fill="#9a3412" stroke="#fff" stroke-opacity="0.12" stroke-width="0.8"/>
+        <text transform="matrix(0.866 -0.5 0.866 0.5 67.2 560.0)" x="12.0" y="15.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="9" font-weight="700" fill="#64210b">SH</text>
+      </g>
+      <text x="136" y="588" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#fff">Skin Health AI</text>
+      <text x="340" y="587" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#c7d2fe">Explainable skin disease identification</text>
+      <rect x="693.2" y="570" width="70" height="28" rx="14" fill="#7c390b"/>
+      <rect x="692.4" y="569" width="70" height="28" rx="14" fill="#7c390b"/>
+      <rect x="691.6" y="568" width="70" height="28" rx="14" fill="#7c390b"/>
+      <rect x="690.8" y="567" width="70" height="28" rx="14" fill="#7c390b"/>
+      <rect x="690" y="566" width="70" height="28" rx="14" fill="#d36112" stroke="#fed7aa" stroke-opacity="0.8"/>
+      <text x="725" y="585" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fff">Python</text>
+      <rect x="774.8" y="570" width="138" height="28" rx="14" fill="#7c390b"/>
+      <rect x="774.0" y="569" width="138" height="28" rx="14" fill="#7c390b"/>
+      <rect x="773.2" y="568" width="138" height="28" rx="14" fill="#7c390b"/>
+      <rect x="772.4" y="567" width="138" height="28" rx="14" fill="#7c390b"/>
+      <rect x="772" y="566" width="138" height="28" rx="14" fill="#d36112" stroke="#fed7aa" stroke-opacity="0.8"/>
+      <text x="841" y="585" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" fill="#fff">EfficientNet-B0</text>
+      <g clip-path="url(#r3)"><rect x="-130" y="532" width="90" height="96" fill="url(#shine)" transform="skewX(-20)">
+        <animate attributeName="x" values="-170;1150;1150" keyTimes="0;0.45;1" dur="6s" begin="3.5999999999999996s" repeatCount="indefinite"/>
+      </rect></g>
+    </g>
+    <rect x="30" y="150" width="960" height="26" fill="url(#scan)">
+      <animate attributeName="y" values="150;590;150" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
