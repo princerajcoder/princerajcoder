@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="ABOUT ME">
+  <title>ABOUT ME</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#99f6e4"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+  </defs>
+  <text x="458.1" y="70.1" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="#0b655b" text-anchor="middle">ABOUT ME</text>
+  <text x="457.2" y="69.2" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="#0b5b54" text-anchor="middle">ABOUT ME</text>
+  <text x="456.3" y="68.3" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="#0b524d" text-anchor="middle">ABOUT ME</text>
+  <text x="455.4" y="67.4" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="#0b4847" text-anchor="middle">ABOUT ME</text>
+  <text x="454.5" y="66.5" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="#0b3f40" text-anchor="middle">ABOUT ME</text>
+  <text x="453.6" y="65.6" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="#0b353a" text-anchor="middle">ABOUT ME</text>
+  <text x="452.7" y="64.7" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="#0b2c33" text-anchor="middle">ABOUT ME</text>
+  <text x="451.8" y="63.8" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="#0b222d" text-anchor="middle">ABOUT ME</text>
+  <text x="450.9" y="62.9" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="#0b1926" text-anchor="middle">ABOUT ME</text>
+  <text x="450.0" y="62" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="50" font-weight="900" fill="url(#g)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" text-anchor="middle">ABOUT ME</text>
+  <text x="450.0" y="96" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#94a3b8" letter-spacing="2">// whoami</text>
+</svg>

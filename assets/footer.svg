@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-label="Code. Learn. Build. Repeat.">
+  <title>Code. Learn. Build. Repeat.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140d33"/><stop offset="1" stop-color="#2a0f4d"/></linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67e8f9"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1100" height="300" rx="28" fill="url(#bg)"/>
+  <path d="M0,232.0 L20,235.2 L40,238.2 L60,240.9 L80,243.1 L100,244.7 L120,245.7 L140,246.0 L160,245.5 L180,244.4 L200,242.6 L220,240.2 L240,237.4 L260,234.4 L280,231.2 L300,228.1 L320,225.1 L340,222.5 L360,220.4 L380,219.0 L400,218.1 L420,218.1 L440,218.7 L460,220.0 L480,222.0 L500,224.4 L520,227.3 L540,230.4 L560,233.6 L580,236.7 L600,239.6 L620,242.0 L640,244.0 L660,245.3 L680,245.9 L700,245.9 L720,245.0 L740,243.6 L760,241.5 L780,238.9 L800,235.9 L820,232.8 L840,229.6 L860,226.6 L880,223.8 L900,221.4 L920,219.6 L940,218.5 L960,218.0 L980,218.3 L1000,219.3 L1020,220.9 L1040,223.1 L1060,225.8 L1080,228.8 L1100,232.0 L1120,235.2 L1140,238.2 L1160,240.9 L1180,243.1 L1200,244.7 L1220,245.7 L1240,246.0 L1260,245.5 L1280,244.4 L1300,242.6 L1320,240.2 L1340,237.4 L1360,234.4 L1380,231.2 L1400,228.1 L1420,225.1 L1440,222.5 L1460,220.4 L1480,219.0 L1500,218.1 L1520,218.1 L1540,218.7 L1560,220.0 L1580,222.0 L1600,224.4 L1620,227.3 L1640,230.4 L1660,233.6 L1680,236.7 L1700,239.6 L1720,242.0 L1740,244.0 L1760,245.3 L1780,245.9 L1800,245.9 L1820,245.0 L1840,243.6 L1860,241.5 L1880,238.9 L1900,235.9 L1920,232.8 L1940,229.6 L1960,226.6 L1980,223.8 L2000,221.4 L2020,219.6 L2040,218.5 L2060,218.0 L2080,218.3 L2100,219.3 L2120,220.9 L2140,223.1 L2160,225.8 L2180,228.8 L2200,232.0 L2220,300 L0,300 Z" fill="#7c3aed" opacity="0.35">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1100 0" dur="14s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0,246.0 L20,249.4 L40,252.3 L60,254.6 L80,255.8 L100,255.9 L120,254.8 L140,252.8 L160,249.9 L180,246.6 L200,243.2 L220,240.1 L240,237.7 L260,236.3 L280,236.0 L300,236.9 L320,238.8 L340,241.6 L360,244.9 L380,248.3 L400,251.4 L420,253.9 L440,255.5 L460,256.0 L480,255.3 L500,253.6 L520,250.9 L540,247.7 L560,244.3 L580,241.1 L600,238.4 L620,236.7 L640,236.0 L660,236.5 L680,238.1 L700,240.6 L720,243.7 L740,247.1 L760,250.4 L780,253.2 L800,255.1 L820,256.0 L840,255.7 L860,254.3 L880,251.9 L900,248.8 L920,245.4 L940,242.1 L960,239.2 L980,237.2 L1000,236.1 L1020,236.2 L1040,237.4 L1060,239.7 L1080,242.6 L1100,246.0 L1120,249.4 L1140,252.3 L1160,254.6 L1180,255.8 L1200,255.9 L1220,254.8 L1240,252.8 L1260,249.9 L1280,246.6 L1300,243.2 L1320,240.1 L1340,237.7 L1360,236.3 L1380,236.0 L1400,236.9 L1420,238.8 L1440,241.6 L1460,244.9 L1480,248.3 L1500,251.4 L1520,253.9 L1540,255.5 L1560,256.0 L1580,255.3 L1600,253.6 L1620,250.9 L1640,247.7 L1660,244.3 L1680,241.1 L1700,238.4 L1720,236.7 L1740,236.0 L1760,236.5 L1780,238.1 L1800,240.6 L1820,243.7 L1840,247.1 L1860,250.4 L1880,253.2 L1900,255.1 L1920,256.0 L1940,255.7 L1960,254.3 L1980,251.9 L2000,248.8 L2020,245.4 L2040,242.1 L2060,239.2 L2080,237.2 L2100,236.1 L2120,236.2 L2140,237.4 L2160,239.7 L2180,242.6 L2200,246.0 L2220,300 L0,300 Z" fill="#22d3ee" opacity="0.3">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1100 0" dur="10s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0,262.0 L20,263.8 L40,265.5 L60,267.1 L80,268.3 L100,269.3 L120,269.8 L140,270.0 L160,269.7 L180,269.1 L200,268.0 L220,266.7 L240,265.1 L260,263.4 L280,261.5 L300,259.7 L320,258.1 L340,256.6 L360,255.4 L380,254.5 L400,254.1 L420,254.0 L440,254.4 L460,255.1 L480,256.3 L500,257.7 L520,259.3 L540,261.1 L560,262.9 L580,264.7 L600,266.3 L620,267.7 L640,268.9 L660,269.6 L680,270.0 L700,269.9 L720,269.5 L740,268.6 L760,267.4 L780,265.9 L800,264.3 L820,262.5 L840,260.6 L860,258.9 L880,257.3 L900,256.0 L920,254.9 L940,254.3 L960,254.0 L980,254.2 L1000,254.7 L1020,255.7 L1040,256.9 L1060,258.5 L1080,260.2 L1100,262.0 L1120,263.8 L1140,265.5 L1160,267.1 L1180,268.3 L1200,269.3 L1220,269.8 L1240,270.0 L1260,269.7 L1280,269.1 L1300,268.0 L1320,266.7 L1340,265.1 L1360,263.4 L1380,261.5 L1400,259.7 L1420,258.1 L1440,256.6 L1460,255.4 L1480,254.5 L1500,254.1 L1520,254.0 L1540,254.4 L1560,255.1 L1580,256.3 L1600,257.7 L1620,259.3 L1640,261.1 L1660,262.9 L1680,264.7 L1700,266.3 L1720,267.7 L1740,268.9 L1760,269.6 L1780,270.0 L1800,269.9 L1820,269.5 L1840,268.6 L1860,267.4 L1880,265.9 L1900,264.3 L1920,262.5 L1940,260.6 L1960,258.9 L1980,257.3 L2000,256.0 L2020,254.9 L2040,254.3 L2060,254.0 L2080,254.2 L2100,254.7 L2120,255.7 L2140,256.9 L2160,258.5 L2180,260.2 L2200,262.0 L2220,300 L0,300 Z" fill="#f472b6" opacity="0.35">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1100 0" dur="18s" repeatCount="indefinite"/>
+  </path>
+  <text x="559.0" y="139.0" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#6d28d9" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="558.1" y="138.1" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#6526ca" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="557.2" y="137.2" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#5d25bc" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="556.3" y="136.3" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#5524ae" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="555.4" y="135.4" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#4d22a0" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="554.5" y="134.5" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#452192" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="553.6" y="133.6" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#3d2083" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="552.7" y="132.7" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#351e75" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="551.8" y="131.8" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#2d1d67" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="550.9" y="130.9" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="#251c59" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="550.0" y="130" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="52" font-weight="900" fill="url(#tg)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" text-anchor="middle">CODE. LEARN. BUILD. REPEAT.</text>
+  <text x="550.0" y="176" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="17" fill="#c4b5fd" letter-spacing="3">TURNING IDEAS INTO IMPACTFUL SOFTWARE</text>
+  <circle cx="240" cy="64.4" r="26.4" fill="#14b8a6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="240" cy="94.0" rx="21.0" ry="5.7" fill="#14b8a6" opacity="0.22">
+    <animate attributeName="rx" values="21.0;16.2;21.0" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+    <polygon points="240,38.0 259.1,49.0 240,60 220.9,49.0" fill="#99f6e4" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="220.9,49.0 240,60 240,82 220.9,71.0" fill="#14b8a6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="240,60 259.1,49.0 259.1,71.0 240,82" fill="#0f766e" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+  </g>
+  <circle cx="364" cy="42.4" r="26.4" fill="#8b5cf6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="364" cy="72.0" rx="21.0" ry="5.7" fill="#8b5cf6" opacity="0.22">
+    <animate attributeName="rx" values="21.0;16.2;21.0" dur="3.4s" begin="0.35s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.4s" begin="0.35s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.4s" begin="0.35s" repeatCount="indefinite"/>
+    <polygon points="364,16.0 383.1,27.0 364,38 344.9,27.0" fill="#ddd6fe" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="344.9,27.0 364,38 364,60 344.9,49.0" fill="#8b5cf6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="364,38 383.1,27.0 383.1,49.0 364,60" fill="#5b21b6" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+  </g>
+  <circle cx="488" cy="64.4" r="26.4" fill="#ec4899" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="488" cy="94.0" rx="21.0" ry="5.7" fill="#ec4899" opacity="0.22">
+    <animate attributeName="rx" values="21.0;16.2;21.0" dur="3.4s" begin="0.7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.4s" begin="0.7s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.4s" begin="0.7s" repeatCount="indefinite"/>
+    <polygon points="488,38.0 507.1,49.0 488,60 468.9,49.0" fill="#fbcfe8" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="468.9,49.0 488,60 488,82 468.9,71.0" fill="#ec4899" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="488,60 507.1,49.0 507.1,71.0 488,82" fill="#9d174d" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+  </g>
+  <circle cx="612" cy="42.4" r="26.4" fill="#22c55e" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="612" cy="72.0" rx="21.0" ry="5.7" fill="#22c55e" opacity="0.22">
+    <animate attributeName="rx" values="21.0;16.2;21.0" dur="3.4s" begin="1.0499999999999998s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.4s" begin="1.0499999999999998s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.4s" begin="1.0499999999999998s" repeatCount="indefinite"/>
+    <polygon points="612,16.0 631.1,27.0 612,38 592.9,27.0" fill="#bbf7d0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="592.9,27.0 612,38 612,60 592.9,49.0" fill="#22c55e" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="612,38 631.1,27.0 631.1,49.0 612,60" fill="#166534" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+  </g>
+  <circle cx="736" cy="64.4" r="26.4" fill="#f97316" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="736" cy="94.0" rx="21.0" ry="5.7" fill="#f97316" opacity="0.22">
+    <animate attributeName="rx" values="21.0;16.2;21.0" dur="3.4s" begin="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.4s" begin="1.4s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.4s" begin="1.4s" repeatCount="indefinite"/>
+    <polygon points="736,38.0 755.1,49.0 736,60 716.9,49.0" fill="#fed7aa" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="716.9,49.0 736,60 736,82 716.9,71.0" fill="#f97316" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="736,60 755.1,49.0 755.1,71.0 736,82" fill="#9a3412" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+  </g>
+  <circle cx="860" cy="42.4" r="26.4" fill="#3b82f6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="860" cy="72.0" rx="21.0" ry="5.7" fill="#3b82f6" opacity="0.22">
+    <animate attributeName="rx" values="21.0;16.2;21.0" dur="3.4s" begin="1.75s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.4s" begin="1.75s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.4s" begin="1.75s" repeatCount="indefinite"/>
+    <polygon points="860,16.0 879.1,27.0 860,38 840.9,27.0" fill="#bfdbfe" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="840.9,27.0 860,38 860,60 840.9,49.0" fill="#3b82f6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="860,38 879.1,27.0 879.1,49.0 860,60" fill="#1e3a8a" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+  </g>
+</svg>

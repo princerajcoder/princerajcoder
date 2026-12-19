@@ -4,118 +4,134 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+%26+Backend+Enthusiast;Building+Projects+That+Matter;Always+Learning+Something+New" alt="Typing SVG" />
+<a href="https://github.com/princerajcoder"><img src="https://img.shields.io/badge/GitHub-princerajcoder-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:prince.raj.engineer01@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=princerajcoder&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/h-about.svg" width="640" alt="About me"/>
+</div>
 
-## 👨‍💻 About Me
+<br/>
 
-```yaml
-name: Prince Raj
-education: B.Tech Information Technology
-university: KIIT University
-graduation: 2027
-role: Full Stack Developer | AI Engineer
-currently_learning: RAG, MCP, AI Integrations
-focus: Building scalable applications
-```
+<div align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal intro"/>
+</div>
 
-- 🚀 Building real-world applications with modern technologies.
-- 🧠 Exploring AI engineering, backend systems and intelligent applications.
-- 💻 Interested in scalable software architecture and problem-solving.
-- 🎯 Preparing for Software Development Engineering opportunities.
+<br/>
 
----
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <h3>🎓</h3>
+      <b>B.Tech IT</b><br/>
+      <sub>KIIT University<br/>Class of 2027</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🚀</h3>
+      <b>Building</b><br/>
+      <sub>Real-world apps with<br/>modern technologies</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🧠</h3>
+      <b>Learning</b><br/>
+      <sub>RAG, MCP and<br/>AI integrations</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🎯</h3>
+      <b>Preparing</b><br/>
+      <sub>Software Development<br/>Engineer opportunities</sub>
+    </td>
+  </tr>
+</table>
 
-## ⚡ Technology Universe
+<div align="center">
+<img src="./assets/divider.svg" width="100%" alt=""/>
+</div>
+
+<div align="center">
+  <img src="./assets/skills-3d.svg" width="100%" alt="Tech universe"/>
+</div>
+
+<div align="center">
+<img src="./assets/divider.svg" width="100%" alt=""/>
+</div>
+
+<div align="center">
+  <img src="./assets/projects-3d.svg" width="100%" alt="Featured projects"/>
+</div>
+
+<br/>
 
 <div align="center">
 
-### Languages
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,sql" />
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
-
-### Backend & Database
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,supabase,prisma" />
-
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,vercel,aws" />
+| Project | What it is | Stack |
+|:--|:--|:--|
+| 🎥 **NexMeet** | AI-powered video conferencing SaaS | `Next.js` `LiveKit` `Supabase` |
+| 💸 **Finexis** | AI-powered finance application | `React` `AI` `APIs` |
+| 🌍 **Wanderlust** | Full-stack travel application | `MERN` |
+| 🩺 **Skin Health AI** | Explainable skin disease identification | `Python` `EfficientNet-B0` |
 
 </div>
 
----
-
-## 🚀 Featured Projects
-
 <div align="center">
-
-| Project | Description | Technology |
-|:---|:---|:---|
-| **NexMeet** | AI-powered video conferencing SaaS | Next.js, LiveKit, Supabase |
-| **Finexis** | AI-powered finance application | React, AI, APIs |
-| **Wanderlust** | Full-stack travel application | MERN Stack |
-| **Skin Health AI** | Explainable skin disease identification | Python, EfficientNet-B0 |
-
+<img src="./assets/divider.svg" width="100%" alt=""/>
 </div>
 
----
-
-## 📊 GitHub Analytics
-
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=princerajcoder&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princerajcoder&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=princerajcoder&theme=tokyonight&hide_border=true" />
-
+  <img src="./assets/h-3d.svg" width="640" alt="3D contributions"/>
+  <br/><br/>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
 </div>
 
----
-
-## 🐍 Contribution Activity
-
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/princerajcoder/princerajcoder/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation" />
-
+<img src="./assets/divider.svg" width="100%" alt=""/>
 </div>
 
----
-
-## 🌐 Connect With Me
-
 <div align="center">
-
-<a href="https://github.com/princerajcoder">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:prince.raj.engineer01@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
+  <img src="./assets/h-stats.svg" width="640" alt="GitHub analytics"/>
+  <br/><br/>
+  <img height="190" src="https://github-readme-stats.vercel.app/api?username=princerajcoder&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0d1117" alt="Stats"/>
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princerajcoder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=princerajcoder&theme=tokyonight&hide_border=true&background=0D1117" alt="Streak"/>
+  <br/><br/>
+  <img src="https://github-profile-trophy.vercel.app/?username=princerajcoder&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" alt="Trophies"/>
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=princerajcoder&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%" alt="Activity graph"/>
 </div>
 
----
+<div align="center">
+<img src="./assets/divider.svg" width="100%" alt=""/>
+</div>
 
 <div align="center">
+  <img src="./assets/h-snake.svg" width="640" alt="Snake mode"/>
+  <br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/princerajcoder/princerajcoder/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/princerajcoder/princerajcoder/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
+  </picture>
+</div>
 
-### 💡 CODE. LEARN. BUILD. REPEAT.
+<div align="center">
+<img src="./assets/divider.svg" width="100%" alt=""/>
+</div>
 
-*Turning ideas into impactful software.*
+<div align="center">
+  <img src="./assets/h-connect.svg" width="640" alt="Let's connect"/>
+  <br/><br/>
+  <a href="https://github.com/princerajcoder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:prince.raj.engineer01@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</div>
 
-<img src="https://komarev.com/ghpvc/?username=princerajcoder&label=Profile%20Views&color=00eaff&style=flat" />
+<br/>
 
+<div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Code. Learn. Build. Repeat."/>
 </div>

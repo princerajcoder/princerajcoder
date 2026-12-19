@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="494" viewBox="0 0 1000 494" role="img" aria-label="Animated terminal introducing Prince Raj">
+  <title>Animated terminal introducing Prince Raj</title>
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1036"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <clipPath id="c0"><rect x="40" y="80" width="0" height="28"><animate attributeName="width" from="0" to="84" dur="0.44s" begin="0.60s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c1"><rect x="40" y="108" width="0" height="28"><animate attributeName="width" from="0" to="507" dur="0.99s" begin="1.49s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="40" y="136" width="0" height="28"><animate attributeName="width" from="0" to="156" dur="0.88s" begin="2.68s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="40" y="164" width="0" height="28"><animate attributeName="width" from="0" to="435" dur="0.85s" begin="4.01s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="40" y="192" width="0" height="28"><animate attributeName="width" from="0" to="480" dur="0.94s" begin="5.06s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c5"><rect x="40" y="220" width="0" height="28"><animate attributeName="width" from="0" to="408" dur="0.79s" begin="6.19s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c6"><rect x="40" y="248" width="0" height="28"><animate attributeName="width" from="0" to="129" dur="0.71s" begin="7.18s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c7"><rect x="40" y="276" width="0" height="28"><animate attributeName="width" from="0" to="345" dur="0.67s" begin="8.35s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c8"><rect x="40" y="304" width="0" height="28"><animate attributeName="width" from="0" to="264" dur="0.50s" begin="9.21s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c9"><rect x="40" y="332" width="0" height="28"><animate attributeName="width" from="0" to="435" dur="0.85s" begin="9.92s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c10"><rect x="40" y="360" width="0" height="28"><animate attributeName="width" from="0" to="129" dur="0.71s" begin="10.96s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c11"><rect x="40" y="388" width="0" height="28"><animate attributeName="width" from="0" to="255" dur="0.49s" begin="12.13s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <rect x="22" y="38" width="970" height="458" rx="18" fill="#a855f7" opacity="0.18" filter="url(#blur)"/>
+  <rect x="30" y="30" width="960" height="454" rx="16" fill="#06050f"/>
+  <rect x="28" y="28" width="960" height="454" rx="16" fill="#080715"/>
+  <rect x="26" y="26" width="960" height="454" rx="16" fill="#0a091b"/>
+  <rect x="24" y="24" width="960" height="454" rx="16" fill="#0d0b20"/>
+  <rect x="22" y="22" width="960" height="454" rx="16" fill="#0f0e27"/>
+  <rect x="20" y="20" width="960" height="454" rx="16" fill="url(#win)" stroke="#a78bfa" stroke-opacity="0.6"/>
+  <path d="M20 36 a16 16 0 0 1 16 -16 H964 a16 16 0 0 1 16 16 V62 H20 Z" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="48" cy="41" r="7" fill="#ff5f56"/>
+  <circle cx="72" cy="41" r="7" fill="#ffbd2e"/>
+  <circle cx="96" cy="41" r="7" fill="#27c93f"/>
+  <text x="500.0" y="46" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" fill="#94a3b8">prince@kiit: ~/princerajcoder</text>
+  <g clip-path="url(#c0)"><text x="50" y="100" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" xml:space="preserve"><tspan fill="#22c55e" font-weight="700">$ </tspan><tspan fill="#e0e7ff">whoami</tspan></text></g>
+  <g clip-path="url(#c1)"><text x="50" y="128" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#c4b5fd" xml:space="preserve">prince_raj  # B.Tech IT, KIIT University, class of 2027</text></g>
+  <g clip-path="url(#c2)"><text x="50" y="156" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" xml:space="preserve"><tspan fill="#22c55e" font-weight="700">$ </tspan><tspan fill="#e0e7ff">cat stack.json</tspan></text></g>
+  <g clip-path="url(#c3)"><text x="50" y="184" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#67e8f9" xml:space="preserve">{ &quot;frontend&quot;: [&quot;Next.js&quot;, &quot;React&quot;, &quot;Tailwind&quot;],</text></g>
+  <g clip-path="url(#c4)"><text x="50" y="212" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#67e8f9" xml:space="preserve">  &quot;backend&quot;:  [&quot;Node.js&quot;, &quot;Supabase&quot;, &quot;PostgreSQL&quot;],</text></g>
+  <g clip-path="url(#c5)"><text x="50" y="240" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#67e8f9" xml:space="preserve">  &quot;realtime&quot;: [&quot;LiveKit&quot;, &quot;Clerk&quot;, &quot;Groq&quot;] }</text></g>
+  <g clip-path="url(#c6)"><text x="50" y="268" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" xml:space="preserve"><tspan fill="#22c55e" font-weight="700">$ </tspan><tspan fill="#e0e7ff">cat now.txt</tspan></text></g>
+  <g clip-path="url(#c7)"><text x="50" y="296" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#c4b5fd" xml:space="preserve">learning  : RAG, MCP, AI integrations</text></g>
+  <g clip-path="url(#c8)"><text x="50" y="324" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#c4b5fd" xml:space="preserve">building  : NexMeet, Finexis</text></g>
+  <g clip-path="url(#c9)"><text x="50" y="352" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#c4b5fd" xml:space="preserve">preparing : Software Development Engineer roles</text></g>
+  <g clip-path="url(#c10)"><text x="50" y="380" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" xml:space="preserve"><tspan fill="#22c55e" font-weight="700">$ </tspan><tspan fill="#e0e7ff">echo $MOTTO</tspan></text></g>
+  <g clip-path="url(#c11)"><text x="50" y="408" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#c4b5fd" xml:space="preserve">CODE. LEARN. BUILD. REPEAT.</text></g>
+  <text x="50" y="436" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#22c55e" font-weight="700" opacity="0">$ <set attributeName="opacity" to="1" begin="12.92s" fill="freeze"/></text>
+  <rect x="68" y="422" width="9" height="18" fill="#22d3ee" opacity="0"><set attributeName="opacity" to="1" begin="12.92s" fill="freeze"/><animate attributeName="opacity" values="1;0;1" dur="1s" begin="12.92s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,0 +1,477 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="900" viewBox="0 0 1100 900" role="img" aria-label="Technology universe - isometric skill cubes">
+  <title>Technology universe - isometric skill cubes</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset="1" stop-color="#1a1036"/></linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1100" height="900" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1098" height="898" rx="27" fill="none" stroke="#a78bfa" stroke-opacity="0.35"/>
+  <text x="57.2" y="85.2" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#6d28d9" text-anchor="start">TECH UNIVERSE</text>
+  <text x="56.3" y="84.3" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#6326c7" text-anchor="start">TECH UNIVERSE</text>
+  <text x="55.4" y="83.4" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#5924b5" text-anchor="start">TECH UNIVERSE</text>
+  <text x="54.5" y="82.5" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#4f23a3" text-anchor="start">TECH UNIVERSE</text>
+  <text x="53.6" y="81.6" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#452192" text-anchor="start">TECH UNIVERSE</text>
+  <text x="52.7" y="80.7" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#3b1f80" text-anchor="start">TECH UNIVERSE</text>
+  <text x="51.8" y="79.8" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#311e6e" text-anchor="start">TECH UNIVERSE</text>
+  <text x="50.9" y="78.9" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="#271c5c" text-anchor="start">TECH UNIVERSE</text>
+  <text x="50" y="78" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="46" font-weight="900" fill="url(#tg)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" text-anchor="start">TECH UNIVERSE</text>
+  <text x="52" y="112" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" fill="#94a3b8">// tools I build, ship and break things with</text>
+  <!-- row: LANGUAGES -->
+  <rect x="40" y="158" width="5" height="96" rx="2.5" fill="#14b8a6"/>
+  <text x="62" y="202" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="21" font-weight="900" fill="#99f6e4">LANGUAGES</text>
+  <text x="62" y="228" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" fill="#94a3b8">5 technologies</text>
+  <line x1="40" y1="290" x2="1060" y2="290" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="330" cy="222.4" r="62.4" fill="#14b8a6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="330" cy="276.0" rx="49.5" ry="13.5" fill="#14b8a6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
+    <polygon points="330,160.0 375.0,186.0 330,212 285.0,186.0" fill="#99f6e4" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="285.0,186.0 330,212 330,264 285.0,238.0" fill="#14b8a6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="330,212 375.0,186.0 375.0,238.0 330,264" fill="#0f766e" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 285.0 186.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#094c47">Ja</text>
+    <text transform="matrix(0.866 0.5 0 1 285.0 186.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Java</text>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 212.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 212.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 212.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="458" cy="222.4" r="62.4" fill="#14b8a6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="458" cy="276.0" rx="49.5" ry="13.5" fill="#14b8a6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.1s" begin="0.25s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.1s" begin="0.25s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.1s" begin="0.25s" repeatCount="indefinite"/>
+    <polygon points="458,160.0 503.0,186.0 458,212 413.0,186.0" fill="#99f6e4" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="413.0,186.0 458,212 458,264 413.0,238.0" fill="#14b8a6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="458,212 503.0,186.0 503.0,238.0 458,264" fill="#0f766e" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 413.0 186.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#094c47">Py</text>
+    <text transform="matrix(0.866 0.5 0 1 413.0 186.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Python</text>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 212.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 212.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 212.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="586" cy="222.4" r="62.4" fill="#14b8a6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="586" cy="276.0" rx="49.5" ry="13.5" fill="#14b8a6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.6s" begin="0.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.6s" begin="0.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.6s" begin="0.5s" repeatCount="indefinite"/>
+    <polygon points="586,160.0 631.0,186.0 586,212 541.0,186.0" fill="#99f6e4" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="541.0,186.0 586,212 586,264 541.0,238.0" fill="#14b8a6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="586,212 631.0,186.0 631.0,238.0 586,264" fill="#0f766e" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 541.0 186.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#094c47">JS</text>
+    <text transform="matrix(0.866 0.5 0 1 541.0 186.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">JavaScript</text>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 212.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 212.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 212.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="714" cy="222.4" r="62.4" fill="#14b8a6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="714" cy="276.0" rx="49.5" ry="13.5" fill="#14b8a6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="5.1s" begin="0.75s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="5.1s" begin="0.75s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5.1s" begin="0.75s" repeatCount="indefinite"/>
+    <polygon points="714,160.0 759.0,186.0 714,212 669.0,186.0" fill="#99f6e4" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="669.0,186.0 714,212 714,264 669.0,238.0" fill="#14b8a6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="714,212 759.0,186.0 759.0,238.0 714,264" fill="#0f766e" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 669.0 186.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#094c47">TS</text>
+    <text transform="matrix(0.866 0.5 0 1 669.0 186.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">TypeScript</text>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 212.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 212.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 212.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="842" cy="222.4" r="62.4" fill="#14b8a6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="842" cy="276.0" rx="49.5" ry="13.5" fill="#14b8a6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="1.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="1.0s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="1.0s" repeatCount="indefinite"/>
+    <polygon points="842,160.0 887.0,186.0 842,212 797.0,186.0" fill="#99f6e4" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="797.0,186.0 842,212 842,264 797.0,238.0" fill="#14b8a6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="842,212 887.0,186.0 887.0,238.0 842,264" fill="#0f766e" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 797.0 186.0)" x="26.0" y="30.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#094c47">SQL</text>
+    <text transform="matrix(0.866 0.5 0 1 797.0 186.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">SQL</text>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 212.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 212.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 212.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <!-- row: FRONTEND -->
+  <rect x="40" y="308" width="5" height="96" rx="2.5" fill="#8b5cf6"/>
+  <text x="62" y="352" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="21" font-weight="900" fill="#ddd6fe">FRONTEND</text>
+  <text x="62" y="378" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" fill="#94a3b8">5 technologies</text>
+  <line x1="40" y1="440" x2="1060" y2="440" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="330" cy="372.4" r="62.4" fill="#8b5cf6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="330" cy="426.0" rx="49.5" ry="13.5" fill="#8b5cf6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="1.25s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="1.25s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="1.25s" repeatCount="indefinite"/>
+    <polygon points="330,310.0 375.0,336.0 330,362 285.0,336.0" fill="#ddd6fe" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="285.0,336.0 330,362 330,414 285.0,388.0" fill="#8b5cf6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="330,362 375.0,336.0 375.0,388.0 330,414" fill="#5b21b6" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 285.0 336.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#3b1576">Re</text>
+    <text transform="matrix(0.866 0.5 0 1 285.0 336.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">React</text>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 362.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 362.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 362.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="458" cy="372.4" r="62.4" fill="#8b5cf6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="458" cy="426.0" rx="49.5" ry="13.5" fill="#8b5cf6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.1s" begin="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.1s" begin="1.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.1s" begin="1.5s" repeatCount="indefinite"/>
+    <polygon points="458,310.0 503.0,336.0 458,362 413.0,336.0" fill="#ddd6fe" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="413.0,336.0 458,362 458,414 413.0,388.0" fill="#8b5cf6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="458,362 503.0,336.0 503.0,388.0 458,414" fill="#5b21b6" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 413.0 336.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#3b1576">N</text>
+    <text transform="matrix(0.866 0.5 0 1 413.0 336.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Next.js</text>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 362.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 362.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 362.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="586" cy="372.4" r="62.4" fill="#8b5cf6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="586" cy="426.0" rx="49.5" ry="13.5" fill="#8b5cf6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.6s" begin="1.75s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.6s" begin="1.75s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.6s" begin="1.75s" repeatCount="indefinite"/>
+    <polygon points="586,310.0 631.0,336.0 586,362 541.0,336.0" fill="#ddd6fe" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="541.0,336.0 586,362 586,414 541.0,388.0" fill="#8b5cf6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="586,362 631.0,336.0 631.0,388.0 586,414" fill="#5b21b6" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 541.0 336.0)" x="26.0" y="30.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#3b1576">&lt;/&gt;</text>
+    <text transform="matrix(0.866 0.5 0 1 541.0 336.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">HTML</text>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 362.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 362.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 362.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="714" cy="372.4" r="62.4" fill="#8b5cf6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="714" cy="426.0" rx="49.5" ry="13.5" fill="#8b5cf6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="5.1s" begin="2.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="5.1s" begin="2.0s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5.1s" begin="2.0s" repeatCount="indefinite"/>
+    <polygon points="714,310.0 759.0,336.0 714,362 669.0,336.0" fill="#ddd6fe" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="669.0,336.0 714,362 714,414 669.0,388.0" fill="#8b5cf6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="714,362 759.0,336.0 759.0,388.0 714,414" fill="#5b21b6" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 669.0 336.0)" x="26.0" y="30.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#3b1576">{ }</text>
+    <text transform="matrix(0.866 0.5 0 1 669.0 336.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">CSS</text>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 362.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 362.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 362.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="842" cy="372.4" r="62.4" fill="#8b5cf6" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="842" cy="426.0" rx="49.5" ry="13.5" fill="#8b5cf6" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="2.25s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="2.25s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="2.25s" repeatCount="indefinite"/>
+    <polygon points="842,310.0 887.0,336.0 842,362 797.0,336.0" fill="#ddd6fe" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="797.0,336.0 842,362 842,414 797.0,388.0" fill="#8b5cf6" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="842,362 887.0,336.0 887.0,388.0 842,414" fill="#5b21b6" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 797.0 336.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#3b1576">Tw</text>
+    <text transform="matrix(0.866 0.5 0 1 797.0 336.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Tailwind</text>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 362.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 362.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 362.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <!-- row: BACKEND &amp; DB -->
+  <rect x="40" y="458" width="5" height="96" rx="2.5" fill="#22c55e"/>
+  <text x="62" y="502" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="21" font-weight="900" fill="#bbf7d0">BACKEND &amp; DB</text>
+  <text x="62" y="528" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" fill="#94a3b8">6 technologies</text>
+  <line x1="40" y1="590" x2="1060" y2="590" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="330" cy="522.4" r="62.4" fill="#22c55e" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="330" cy="576.0" rx="49.5" ry="13.5" fill="#22c55e" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="2.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="2.5s" repeatCount="indefinite"/>
+    <polygon points="330,460.0 375.0,486.0 330,512 285.0,486.0" fill="#bbf7d0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="285.0,486.0 330,512 330,564 285.0,538.0" fill="#22c55e" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="330,512 375.0,486.0 375.0,538.0 330,564" fill="#166534" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 285.0 486.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#0e4121">No</text>
+    <text transform="matrix(0.866 0.5 0 1 285.0 486.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Node.js</text>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 512.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 512.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 512.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="458" cy="522.4" r="62.4" fill="#22c55e" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="458" cy="576.0" rx="49.5" ry="13.5" fill="#22c55e" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.1s" begin="2.75s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.1s" begin="2.75s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.1s" begin="2.75s" repeatCount="indefinite"/>
+    <polygon points="458,460.0 503.0,486.0 458,512 413.0,486.0" fill="#bbf7d0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="413.0,486.0 458,512 458,564 413.0,538.0" fill="#22c55e" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="458,512 503.0,486.0 503.0,538.0 458,564" fill="#166534" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 413.0 486.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#0e4121">Ex</text>
+    <text transform="matrix(0.866 0.5 0 1 413.0 486.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Express</text>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 512.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 512.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 512.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="586" cy="522.4" r="62.4" fill="#22c55e" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="586" cy="576.0" rx="49.5" ry="13.5" fill="#22c55e" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.6s" begin="3.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.6s" begin="3.0s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.6s" begin="3.0s" repeatCount="indefinite"/>
+    <polygon points="586,460.0 631.0,486.0 586,512 541.0,486.0" fill="#bbf7d0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="541.0,486.0 586,512 586,564 541.0,538.0" fill="#22c55e" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="586,512 631.0,486.0 631.0,538.0 586,564" fill="#166534" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 541.0 486.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#0e4121">Pg</text>
+    <text transform="matrix(0.866 0.5 0 1 541.0 486.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Postgres</text>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 512.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 512.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 512.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="714" cy="522.4" r="62.4" fill="#22c55e" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="714" cy="576.0" rx="49.5" ry="13.5" fill="#22c55e" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="5.1s" begin="3.25s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="5.1s" begin="3.25s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5.1s" begin="3.25s" repeatCount="indefinite"/>
+    <polygon points="714,460.0 759.0,486.0 714,512 669.0,486.0" fill="#bbf7d0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="669.0,486.0 714,512 714,564 669.0,538.0" fill="#22c55e" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="714,512 759.0,486.0 759.0,538.0 714,564" fill="#166534" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 669.0 486.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#0e4121">Mo</text>
+    <text transform="matrix(0.866 0.5 0 1 669.0 486.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">MongoDB</text>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 512.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 512.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 512.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="842" cy="522.4" r="62.4" fill="#22c55e" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="842" cy="576.0" rx="49.5" ry="13.5" fill="#22c55e" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="3.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="3.5s" repeatCount="indefinite"/>
+    <polygon points="842,460.0 887.0,486.0 842,512 797.0,486.0" fill="#bbf7d0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="797.0,486.0 842,512 842,564 797.0,538.0" fill="#22c55e" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="842,512 887.0,486.0 887.0,538.0 842,564" fill="#166534" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 797.0 486.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#0e4121">Sb</text>
+    <text transform="matrix(0.866 0.5 0 1 797.0 486.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Supabase</text>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 512.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 512.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 512.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="970" cy="522.4" r="62.4" fill="#22c55e" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="970" cy="576.0" rx="49.5" ry="13.5" fill="#22c55e" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.1s" begin="3.75s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.1s" begin="3.75s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.1s" begin="3.75s" repeatCount="indefinite"/>
+    <polygon points="970,460.0 1015.0,486.0 970,512 925.0,486.0" fill="#bbf7d0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="925.0,486.0 970,512 970,564 925.0,538.0" fill="#22c55e" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="970,512 1015.0,486.0 1015.0,538.0 970,564" fill="#166534" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 925.0 486.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#0e4121">Pr</text>
+    <text transform="matrix(0.866 0.5 0 1 925.0 486.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Prisma</text>
+    <rect transform="matrix(0.866 -0.5 0 1 970.0 512.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 970.0 512.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 970.0 512.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <!-- row: AI &amp; REALTIME -->
+  <rect x="40" y="608" width="5" height="96" rx="2.5" fill="#ec4899"/>
+  <text x="62" y="652" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="21" font-weight="900" fill="#fbcfe8">AI &amp; REALTIME</text>
+  <text x="62" y="678" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" fill="#94a3b8">5 technologies</text>
+  <line x1="40" y1="740" x2="1060" y2="740" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="330" cy="672.4" r="62.4" fill="#ec4899" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="330" cy="726.0" rx="49.5" ry="13.5" fill="#ec4899" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="4.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="4.0s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="4.0s" repeatCount="indefinite"/>
+    <polygon points="330,610.0 375.0,636.0 330,662 285.0,636.0" fill="#fbcfe8" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="285.0,636.0 330,662 330,714 285.0,688.0" fill="#ec4899" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="330,662 375.0,636.0 375.0,688.0 330,714" fill="#9d174d" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 285.0 636.0)" x="26.0" y="30.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#660e32">RAG</text>
+    <text transform="matrix(0.866 0.5 0 1 285.0 636.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">RAG</text>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 662.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 662.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 662.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="458" cy="672.4" r="62.4" fill="#ec4899" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="458" cy="726.0" rx="49.5" ry="13.5" fill="#ec4899" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.1s" begin="4.25s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.1s" begin="4.25s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.1s" begin="4.25s" repeatCount="indefinite"/>
+    <polygon points="458,610.0 503.0,636.0 458,662 413.0,636.0" fill="#fbcfe8" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="413.0,636.0 458,662 458,714 413.0,688.0" fill="#ec4899" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="458,662 503.0,636.0 503.0,688.0 458,714" fill="#9d174d" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 413.0 636.0)" x="26.0" y="30.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#660e32">MCP</text>
+    <text transform="matrix(0.866 0.5 0 1 413.0 636.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">MCP</text>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 662.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 662.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 662.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="586" cy="672.4" r="62.4" fill="#ec4899" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="586" cy="726.0" rx="49.5" ry="13.5" fill="#ec4899" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.6s" begin="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.6s" begin="4.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.6s" begin="4.5s" repeatCount="indefinite"/>
+    <polygon points="586,610.0 631.0,636.0 586,662 541.0,636.0" fill="#fbcfe8" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="541.0,636.0 586,662 586,714 541.0,688.0" fill="#ec4899" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="586,662 631.0,636.0 631.0,688.0 586,714" fill="#9d174d" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 541.0 636.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#660e32">Gq</text>
+    <text transform="matrix(0.866 0.5 0 1 541.0 636.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Groq</text>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 662.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 662.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 662.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="714" cy="672.4" r="62.4" fill="#ec4899" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="714" cy="726.0" rx="49.5" ry="13.5" fill="#ec4899" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="5.1s" begin="4.75s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="5.1s" begin="4.75s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5.1s" begin="4.75s" repeatCount="indefinite"/>
+    <polygon points="714,610.0 759.0,636.0 714,662 669.0,636.0" fill="#fbcfe8" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="669.0,636.0 714,662 714,714 669.0,688.0" fill="#ec4899" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="714,662 759.0,636.0 759.0,688.0 714,714" fill="#9d174d" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 669.0 636.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#660e32">LK</text>
+    <text transform="matrix(0.866 0.5 0 1 669.0 636.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">LiveKit</text>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 662.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 662.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 662.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="842" cy="672.4" r="62.4" fill="#ec4899" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="842" cy="726.0" rx="49.5" ry="13.5" fill="#ec4899" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="5.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="5.0s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="5.0s" repeatCount="indefinite"/>
+    <polygon points="842,610.0 887.0,636.0 842,662 797.0,636.0" fill="#fbcfe8" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="797.0,636.0 842,662 842,714 797.0,688.0" fill="#ec4899" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="842,662 887.0,636.0 887.0,688.0 842,714" fill="#9d174d" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 797.0 636.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#660e32">Ck</text>
+    <text transform="matrix(0.866 0.5 0 1 797.0 636.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Clerk</text>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 662.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 662.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 662.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <!-- row: TOOLS &amp; CLOUD -->
+  <rect x="40" y="758" width="5" height="96" rx="2.5" fill="#f97316"/>
+  <text x="62" y="802" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="21" font-weight="900" fill="#fed7aa">TOOLS &amp; CLOUD</text>
+  <text x="62" y="828" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" fill="#94a3b8">6 technologies</text>
+  <line x1="40" y1="890" x2="1060" y2="890" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="330" cy="822.4" r="62.4" fill="#f97316" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="330" cy="876.0" rx="49.5" ry="13.5" fill="#f97316" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="5.25s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="5.25s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="5.25s" repeatCount="indefinite"/>
+    <polygon points="330,760.0 375.0,786.0 330,812 285.0,786.0" fill="#fed7aa" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="285.0,786.0 330,812 330,864 285.0,838.0" fill="#f97316" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="330,812 375.0,786.0 375.0,838.0 330,864" fill="#9a3412" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 285.0 786.0)" x="26.0" y="30.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#64210b">Git</text>
+    <text transform="matrix(0.866 0.5 0 1 285.0 786.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Git</text>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 812.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 812.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 330.0 812.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="458" cy="822.4" r="62.4" fill="#f97316" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="458" cy="876.0" rx="49.5" ry="13.5" fill="#f97316" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.1s" begin="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.1s" begin="5.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.1s" begin="5.5s" repeatCount="indefinite"/>
+    <polygon points="458,760.0 503.0,786.0 458,812 413.0,786.0" fill="#fed7aa" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="413.0,786.0 458,812 458,864 413.0,838.0" fill="#f97316" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="458,812 503.0,786.0 503.0,838.0 458,864" fill="#9a3412" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 413.0 786.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#64210b">GH</text>
+    <text transform="matrix(0.866 0.5 0 1 413.0 786.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">GitHub</text>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 812.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 812.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 458.0 812.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="586" cy="822.4" r="62.4" fill="#f97316" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="586" cy="876.0" rx="49.5" ry="13.5" fill="#f97316" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.6s" begin="5.75s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.6s" begin="5.75s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.6s" begin="5.75s" repeatCount="indefinite"/>
+    <polygon points="586,760.0 631.0,786.0 586,812 541.0,786.0" fill="#fed7aa" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="541.0,786.0 586,812 586,864 541.0,838.0" fill="#f97316" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="586,812 631.0,786.0 631.0,838.0 586,864" fill="#9a3412" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 541.0 786.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#64210b">Lx</text>
+    <text transform="matrix(0.866 0.5 0 1 541.0 786.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Linux</text>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 812.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 812.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 586.0 812.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="714" cy="822.4" r="62.4" fill="#f97316" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="714" cy="876.0" rx="49.5" ry="13.5" fill="#f97316" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="5.1s" begin="6.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="5.1s" begin="6.0s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="5.1s" begin="6.0s" repeatCount="indefinite"/>
+    <polygon points="714,760.0 759.0,786.0 714,812 669.0,786.0" fill="#fed7aa" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="669.0,786.0 714,812 714,864 669.0,838.0" fill="#f97316" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="714,812 759.0,786.0 759.0,838.0 714,864" fill="#9a3412" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 669.0 786.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#64210b">VS</text>
+    <text transform="matrix(0.866 0.5 0 1 669.0 786.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">VS Code</text>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 812.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 812.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 714.0 812.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="842" cy="822.4" r="62.4" fill="#f97316" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="842" cy="876.0" rx="49.5" ry="13.5" fill="#f97316" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="3.6s" begin="6.25s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="3.6s" begin="6.25s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="3.6s" begin="6.25s" repeatCount="indefinite"/>
+    <polygon points="842,760.0 887.0,786.0 842,812 797.0,786.0" fill="#fed7aa" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="797.0,786.0 842,812 842,864 797.0,838.0" fill="#f97316" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="842,812 887.0,786.0 887.0,838.0 842,864" fill="#9a3412" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 797.0 786.0)" x="26.0" y="31.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#64210b">Vc</text>
+    <text transform="matrix(0.866 0.5 0 1 797.0 786.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">Vercel</text>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 812.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 812.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 842.0 812.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <circle cx="970" cy="822.4" r="62.4" fill="#f97316" opacity="0.12" filter="url(#blur)"/>
+  <ellipse cx="970" cy="876.0" rx="49.5" ry="13.5" fill="#f97316" opacity="0.22">
+    <animate attributeName="rx" values="49.5;38.3;49.5" dur="4.1s" begin="6.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.22;0.10;0.22" dur="4.1s" begin="6.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.1s" begin="6.5s" repeatCount="indefinite"/>
+    <polygon points="970,760.0 1015.0,786.0 970,812 925.0,786.0" fill="#fed7aa" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+    <polygon points="925.0,786.0 970,812 970,864 925.0,838.0" fill="#f97316" stroke="#ffffff" stroke-opacity="0.2" stroke-width="0.8"/>
+    <polygon points="970,812 1015.0,786.0 1015.0,838.0 970,864" fill="#9a3412" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+    <text transform="matrix(0.866 -0.5 0.866 0.5 925.0 786.0)" x="26.0" y="30.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#64210b">AWS</text>
+    <text transform="matrix(0.866 0.5 0 1 925.0 786.0)" x="26.0" y="29.1" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="700" fill="#ffffff">AWS</text>
+    <rect transform="matrix(0.866 -0.5 0 1 970.0 812.0)" x="9.4" y="12.5" width="32.2" height="3.2" rx="1.6" fill="#ffffff" opacity="0.38"/>
+    <rect transform="matrix(0.866 -0.5 0 1 970.0 812.0)" x="9.4" y="22.9" width="25.0" height="3.2" rx="1.6" fill="#ffffff" opacity="0.30"/>
+    <rect transform="matrix(0.866 -0.5 0 1 970.0 812.0)" x="9.4" y="33.3" width="17.7" height="3.2" rx="1.6" fill="#ffffff" opacity="0.22"/>
+  </g>
+</svg>
