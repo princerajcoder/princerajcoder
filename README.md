@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="./assets/hero.svg" width="100%" alt="Prince Raj - Full Stack Developer and AI Engineer" />
 
@@ -27,22 +27,22 @@
 <table align="center">
   <tr>
     <td align="center" width="25%">
-      <h3>🎓</h3>
+      <h3>ðŸŽ“</h3>
       <b>B.Tech IT</b><br/>
       <sub>KIIT University<br/>Class of 2027</sub>
     </td>
     <td align="center" width="25%">
-      <h3>🚀</h3>
+      <h3>ðŸš€</h3>
       <b>Building</b><br/>
       <sub>Real-world apps with<br/>modern technologies</sub>
     </td>
     <td align="center" width="25%">
-      <h3>🧠</h3>
+      <h3>ðŸ§ </h3>
       <b>Learning</b><br/>
       <sub>RAG, MCP and<br/>AI integrations</sub>
     </td>
     <td align="center" width="25%">
-      <h3>🎯</h3>
+      <h3>ðŸŽ¯</h3>
       <b>Preparing</b><br/>
       <sub>Software Development<br/>Engineer opportunities</sub>
     </td>
@@ -71,10 +71,10 @@
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| 🎥 **NexMeet** | AI-powered video conferencing SaaS | `Next.js` `LiveKit` `Supabase` |
-| 💸 **Finexis** | AI-powered finance application | `React` `AI` `APIs` |
-| 🌍 **Wanderlust** | Full-stack travel application | `MERN` |
-| 🩺 **Skin Health AI** | Explainable skin disease identification | `Python` `EfficientNet-B0` |
+| ðŸŽ¥ **NexMeet** | AI-powered video conferencing SaaS | `Next.js` `LiveKit` `Supabase` |
+| ðŸ’¸ **Finexis** | AI-powered finance application | `React` `AI` `APIs` |
+| ðŸŒ **Wanderlust** | Full-stack travel application | `MERN` |
+| ðŸ©º **Skin Health AI** | Explainable skin disease identification | `Python` `EfficientNet-B0` |
 
 </div>
 
@@ -100,9 +100,7 @@
   <br/>
   <img src="https://streak-stats.demolab.com?user=princerajcoder&theme=tokyonight&hide_border=true&background=0D1117" alt="Streak"/>
   <br/><br/>
-  <img src="https://github-profile-trophy.vercel.app/?username=princerajcoder&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" alt="Trophies"/>
   <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=princerajcoder&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%" alt="Activity graph"/>
 </div>
 
 <div align="center">
