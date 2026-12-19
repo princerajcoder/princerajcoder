@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340" role="img" aria-label="About me 3D cards">
+  <title>About me 3D cards</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset="1" stop-color="#1a1036"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <clipPath id="k0"><rect x="30" y="38" width="245" height="250" rx="20"/></clipPath>
+    <clipPath id="k1"><rect x="295" y="38" width="245" height="250" rx="20"/></clipPath>
+    <clipPath id="k2"><rect x="560" y="38" width="245" height="250" rx="20"/></clipPath>
+    <clipPath id="k3"><rect x="825" y="38" width="245" height="250" rx="20"/></clipPath>
+  </defs>
+  <rect width="1100" height="340" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1098" height="338" rx="27" fill="none" stroke="#a78bfa" stroke-opacity="0.35"/>
+  <!-- card 1: B.TECH IT -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="6s" begin="0.0s" repeatCount="indefinite"/>
+    <rect x="34" y="58" width="245" height="250" rx="20" fill="#14b8a6" opacity="0.18" filter="url(#blur)"/>
+    <rect x="41.2" y="52" width="245" height="250" rx="20" fill="#0b655b"/>
+    <rect x="39.6" y="50" width="245" height="250" rx="20" fill="#0a5f56"/>
+    <rect x="38.0" y="48" width="245" height="250" rx="20" fill="#095a51"/>
+    <rect x="36.4" y="46" width="245" height="250" rx="20" fill="#09544c"/>
+    <rect x="34.8" y="44" width="245" height="250" rx="20" fill="#084f47"/>
+    <rect x="33.2" y="42" width="245" height="250" rx="20" fill="#084942"/>
+    <rect x="31.6" y="40" width="245" height="250" rx="20" fill="#07443d"/>
+    <rect x="30" y="38" width="245" height="250" rx="20" fill="url(#card)" stroke="#14b8a6" stroke-opacity="0.9" stroke-width="1.5"/>
+    <rect x="50" y="39" width="205" height="2" rx="1" fill="#99f6e4" opacity="0.8"/>
+    <circle cx="152" cy="127.2" r="59.8" fill="#14b8a6" opacity="0.15" filter="url(#blur)"/>
+    <ellipse cx="152" cy="178.0" rx="43.8" ry="12.0" fill="#14b8a6" opacity="0.25">
+      <animate attributeName="rx" values="43.8;31.9;43.8" dur="4.0s" begin="0.0s" repeatCount="indefinite"/>
+    </ellipse>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.0s" begin="0.0s" repeatCount="indefinite"/>
+      <polygon points="152,72.0 191.8,95.0 152,118 112.2,95.0" fill="#99f6e4" stroke="#fff" stroke-opacity="0.35" stroke-width="0.8"/>
+      <polygon points="112.2,95.0 152,118 152,164 112.2,141.0" fill="#14b8a6" stroke="#fff" stroke-opacity="0.2" stroke-width="0.8"/>
+      <polygon points="152,118 191.8,95.0 191.8,141.0 152,164" fill="#0f766e" stroke="#fff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <text transform="matrix(0.866 -0.5 0.866 0.5 112.2 95.0)" x="23.0" y="30.7" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="22" font-weight="700" fill="#094c47">IT</text>
+      <rect transform="matrix(0.866 0.5 0 1 112.2 95.0)" x="8.3" y="11.0" width="28.5" height="3.2" rx="1.6" fill="#fff" opacity="0.38"/>
+      <rect transform="matrix(0.866 0.5 0 1 112.2 95.0)" x="8.3" y="20.2" width="22.1" height="3.2" rx="1.6" fill="#fff" opacity="0.30"/>
+      <rect transform="matrix(0.866 0.5 0 1 112.2 95.0)" x="8.3" y="29.4" width="15.6" height="3.2" rx="1.6" fill="#fff" opacity="0.22"/>
+    </g>
+    <text x="152" y="213" text-anchor="middle" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="22" font-weight="900" fill="#99f6e4">B.TECH IT</text>
+    <line x1="112" y1="226" x2="192" y2="226" stroke="#14b8a6" stroke-opacity="0.6" stroke-dasharray="4 5"/>
+    <text x="152" y="249" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c7d2fe">KIIT University</text>
+    <text x="152" y="271" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c7d2fe">Class of 2027</text>
+    <g clip-path="url(#k0)"><rect x="-110" y="28" width="80" height="270" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="-190;395;395" keyTimes="0;0.4;1" dur="6s" begin="0.0s" repeatCount="indefinite"/>
+    </rect></g>
+  </g>
+  <!-- card 2: BUILDING -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="6s" begin="0.9s" repeatCount="indefinite"/>
+    <rect x="299" y="58" width="245" height="250" rx="20" fill="#8b5cf6" opacity="0.18" filter="url(#blur)"/>
+    <rect x="306.2" y="52" width="245" height="250" rx="20" fill="#4c3287"/>
+    <rect x="304.6" y="50" width="245" height="250" rx="20" fill="#482f7f"/>
+    <rect x="303.0" y="48" width="245" height="250" rx="20" fill="#442d78"/>
+    <rect x="301.4" y="46" width="245" height="250" rx="20" fill="#3f2a71"/>
+    <rect x="299.8" y="44" width="245" height="250" rx="20" fill="#3b2769"/>
+    <rect x="298.2" y="42" width="245" height="250" rx="20" fill="#372462"/>
+    <rect x="296.6" y="40" width="245" height="250" rx="20" fill="#33225b"/>
+    <rect x="295" y="38" width="245" height="250" rx="20" fill="url(#card)" stroke="#8b5cf6" stroke-opacity="0.9" stroke-width="1.5"/>
+    <rect x="315" y="39" width="205" height="2" rx="1" fill="#ddd6fe" opacity="0.8"/>
+    <circle cx="417" cy="127.2" r="59.8" fill="#8b5cf6" opacity="0.15" filter="url(#blur)"/>
+    <ellipse cx="417" cy="178.0" rx="43.8" ry="12.0" fill="#8b5cf6" opacity="0.25">
+      <animate attributeName="rx" values="43.8;31.9;43.8" dur="4.0s" begin="0.4s" repeatCount="indefinite"/>
+    </ellipse>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.0s" begin="0.4s" repeatCount="indefinite"/>
+      <polygon points="417,72.0 456.8,95.0 417,118 377.2,95.0" fill="#ddd6fe" stroke="#fff" stroke-opacity="0.35" stroke-width="0.8"/>
+      <polygon points="377.2,95.0 417,118 417,164 377.2,141.0" fill="#8b5cf6" stroke="#fff" stroke-opacity="0.2" stroke-width="0.8"/>
+      <polygon points="417,118 456.8,95.0 456.8,141.0 417,164" fill="#5b21b6" stroke="#fff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <text transform="matrix(0.866 -0.5 0.866 0.5 377.2 95.0)" x="23.0" y="28.9" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="17" font-weight="700" fill="#3b1576">&lt;/&gt;</text>
+      <rect transform="matrix(0.866 0.5 0 1 377.2 95.0)" x="8.3" y="11.0" width="28.5" height="3.2" rx="1.6" fill="#fff" opacity="0.38"/>
+      <rect transform="matrix(0.866 0.5 0 1 377.2 95.0)" x="8.3" y="20.2" width="22.1" height="3.2" rx="1.6" fill="#fff" opacity="0.30"/>
+      <rect transform="matrix(0.866 0.5 0 1 377.2 95.0)" x="8.3" y="29.4" width="15.6" height="3.2" rx="1.6" fill="#fff" opacity="0.22"/>
+    </g>
+    <text x="417" y="213" text-anchor="middle" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="22" font-weight="900" fill="#ddd6fe">BUILDING</text>
+    <line x1="377" y1="226" x2="457" y2="226" stroke="#8b5cf6" stroke-opacity="0.6" stroke-dasharray="4 5"/>
+    <text x="417" y="249" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c7d2fe">Real-world apps with</text>
+    <text x="417" y="271" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c7d2fe">modern technologies</text>
+    <g clip-path="url(#k1)"><rect x="155" y="28" width="80" height="270" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="75;660;660" keyTimes="0;0.4;1" dur="6s" begin="1.1s" repeatCount="indefinite"/>
+    </rect></g>
+  </g>
+  <!-- card 3: LEARNING -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="6s" begin="1.8s" repeatCount="indefinite"/>
+    <rect x="564" y="58" width="245" height="250" rx="20" fill="#ec4899" opacity="0.18" filter="url(#blur)"/>
+    <rect x="571.2" y="52" width="245" height="250" rx="20" fill="#812754"/>
+    <rect x="569.6" y="50" width="245" height="250" rx="20" fill="#7a254f"/>
+    <rect x="568.0" y="48" width="245" height="250" rx="20" fill="#73234a"/>
+    <rect x="566.4" y="46" width="245" height="250" rx="20" fill="#6c2146"/>
+    <rect x="564.8" y="44" width="245" height="250" rx="20" fill="#651e41"/>
+    <rect x="563.2" y="42" width="245" height="250" rx="20" fill="#5e1c3d"/>
+    <rect x="561.6" y="40" width="245" height="250" rx="20" fill="#571a38"/>
+    <rect x="560" y="38" width="245" height="250" rx="20" fill="url(#card)" stroke="#ec4899" stroke-opacity="0.9" stroke-width="1.5"/>
+    <rect x="580" y="39" width="205" height="2" rx="1" fill="#fbcfe8" opacity="0.8"/>
+    <circle cx="682" cy="127.2" r="59.8" fill="#ec4899" opacity="0.15" filter="url(#blur)"/>
+    <ellipse cx="682" cy="178.0" rx="43.8" ry="12.0" fill="#ec4899" opacity="0.25">
+      <animate attributeName="rx" values="43.8;31.9;43.8" dur="4.0s" begin="0.8s" repeatCount="indefinite"/>
+    </ellipse>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.0s" begin="0.8s" repeatCount="indefinite"/>
+      <polygon points="682,72.0 721.8,95.0 682,118 642.2,95.0" fill="#fbcfe8" stroke="#fff" stroke-opacity="0.35" stroke-width="0.8"/>
+      <polygon points="642.2,95.0 682,118 682,164 642.2,141.0" fill="#ec4899" stroke="#fff" stroke-opacity="0.2" stroke-width="0.8"/>
+      <polygon points="682,118 721.8,95.0 721.8,141.0 682,164" fill="#9d174d" stroke="#fff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <text transform="matrix(0.866 -0.5 0.866 0.5 642.2 95.0)" x="23.0" y="30.7" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="22" font-weight="700" fill="#660e32">AI</text>
+      <rect transform="matrix(0.866 0.5 0 1 642.2 95.0)" x="8.3" y="11.0" width="28.5" height="3.2" rx="1.6" fill="#fff" opacity="0.38"/>
+      <rect transform="matrix(0.866 0.5 0 1 642.2 95.0)" x="8.3" y="20.2" width="22.1" height="3.2" rx="1.6" fill="#fff" opacity="0.30"/>
+      <rect transform="matrix(0.866 0.5 0 1 642.2 95.0)" x="8.3" y="29.4" width="15.6" height="3.2" rx="1.6" fill="#fff" opacity="0.22"/>
+    </g>
+    <text x="682" y="213" text-anchor="middle" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="22" font-weight="900" fill="#fbcfe8">LEARNING</text>
+    <line x1="642" y1="226" x2="722" y2="226" stroke="#ec4899" stroke-opacity="0.6" stroke-dasharray="4 5"/>
+    <text x="682" y="249" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c7d2fe">RAG, MCP and</text>
+    <text x="682" y="271" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c7d2fe">AI integrations</text>
+    <g clip-path="url(#k2)"><rect x="420" y="28" width="80" height="270" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="340;925;925" keyTimes="0;0.4;1" dur="6s" begin="2.2s" repeatCount="indefinite"/>
+    </rect></g>
+  </g>
+  <!-- card 4: PREPARING -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="6s" begin="2.7s" repeatCount="indefinite"/>
+    <rect x="829" y="58" width="245" height="250" rx="20" fill="#f97316" opacity="0.18" filter="url(#blur)"/>
+    <rect x="836.2" y="52" width="245" height="250" rx="20" fill="#883f0c"/>
+    <rect x="834.6" y="50" width="245" height="250" rx="20" fill="#813b0b"/>
+    <rect x="833.0" y="48" width="245" height="250" rx="20" fill="#7a380a"/>
+    <rect x="831.4" y="46" width="245" height="250" rx="20" fill="#72340a"/>
+    <rect x="829.8" y="44" width="245" height="250" rx="20" fill="#6b3109"/>
+    <rect x="828.2" y="42" width="245" height="250" rx="20" fill="#632e08"/>
+    <rect x="826.6" y="40" width="245" height="250" rx="20" fill="#5c2a08"/>
+    <rect x="825" y="38" width="245" height="250" rx="20" fill="url(#card)" stroke="#f97316" stroke-opacity="0.9" stroke-width="1.5"/>
+    <rect x="845" y="39" width="205" height="2" rx="1" fill="#fed7aa" opacity="0.8"/>
+    <circle cx="947" cy="127.2" r="59.8" fill="#f97316" opacity="0.15" filter="url(#blur)"/>
+    <ellipse cx="947" cy="178.0" rx="43.8" ry="12.0" fill="#f97316" opacity="0.25">
+      <animate attributeName="rx" values="43.8;31.9;43.8" dur="4.0s" begin="1.2000000000000002s" repeatCount="indefinite"/>
+    </ellipse>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="4.0s" begin="1.2000000000000002s" repeatCount="indefinite"/>
+      <polygon points="947,72.0 986.8,95.0 947,118 907.2,95.0" fill="#fed7aa" stroke="#fff" stroke-opacity="0.35" stroke-width="0.8"/>
+      <polygon points="907.2,95.0 947,118 947,164 907.2,141.0" fill="#f97316" stroke="#fff" stroke-opacity="0.2" stroke-width="0.8"/>
+      <polygon points="947,118 986.8,95.0 986.8,141.0 947,164" fill="#9a3412" stroke="#fff" stroke-opacity="0.12" stroke-width="0.8"/>
+      <text transform="matrix(0.866 -0.5 0.866 0.5 907.2 95.0)" x="23.0" y="28.2" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#64210b">SDE</text>
+      <rect transform="matrix(0.866 0.5 0 1 907.2 95.0)" x="8.3" y="11.0" width="28.5" height="3.2" rx="1.6" fill="#fff" opacity="0.38"/>
+      <rect transform="matrix(0.866 0.5 0 1 907.2 95.0)" x="8.3" y="20.2" width="22.1" height="3.2" rx="1.6" fill="#fff" opacity="0.30"/>
+      <rect transform="matrix(0.866 0.5 0 1 907.2 95.0)" x="8.3" y="29.4" width="15.6" height="3.2" rx="1.6" fill="#fff" opacity="0.22"/>
+    </g>
+    <text x="947" y="213" text-anchor="middle" font-family="'Segoe UI Black','Arial Black','Helvetica Neue',Impact,sans-serif" font-size="22" font-weight="900" fill="#fed7aa">PREPARING</text>
+    <line x1="907" y1="226" x2="987" y2="226" stroke="#f97316" stroke-opacity="0.6" stroke-dasharray="4 5"/>
+    <text x="947" y="249" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c7d2fe">Software Development</text>
+    <text x="947" y="271" text-anchor="middle" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c7d2fe">Engineer opportunities</text>
+    <g clip-path="url(#k3)"><rect x="685" y="28" width="80" height="270" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="605;1190;1190" keyTimes="0;0.4;1" dur="6s" begin="3.3000000000000003s" repeatCount="indefinite"/>
+    </rect></g>
+  </g>
+</svg>

@@ -24,30 +24,9 @@
 
 <br/>
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <b>&#127891;</b><br/>
-      <b>B.Tech IT</b><br/>
-      <sub>KIIT University<br/>Class of 2027</sub>
-    </td>
-    <td align="center" width="25%">
-      <b>&#128640;</b><br/>
-      <b>Building</b><br/>
-      <sub>Real-world apps with<br/>modern technologies</sub>
-    </td>
-    <td align="center" width="25%">
-      <b>&#129504;</b><br/>
-      <b>Learning</b><br/>
-      <sub>RAG, MCP and<br/>AI integrations</sub>
-    </td>
-    <td align="center" width="25%">
-      <b>&#127919;</b><br/>
-      <b>Preparing</b><br/>
-      <sub>Software Development<br/>Engineer opportunities</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/about-3d.svg" width="100%" alt="About me 3D cards"/>
+</div>
 
 <div align="center">
 <img src="./assets/divider.svg" width="100%" alt=""/>
